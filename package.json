@@ -1,0 +1,16 @@
+{
+  "name": "telegram-guard-bot",
+  "version": "1.0.0",
+  "description": "Telegram Group Guard Bot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "grammy": "^1.30.0"
+  },
+  "license": "MIT"
+}
