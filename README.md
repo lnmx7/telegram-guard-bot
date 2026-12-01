@@ -5,6 +5,7 @@
 [🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/telegram-guard-bot) · [⬇️ Download / تحميل](https://ahmadds.qzz.io/files/telegram_guard_bot.zip)
 
 **Version:** 1.0.0  
+**Language:** JavaScript  
 `Telegram` `Bot` `JavaScript` `Node.js` `grammY` `Moderation` `Anti-Link` `Warn` `Welcome`
 
 ## 🚀 Setup
