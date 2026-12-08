@@ -2,7 +2,7 @@
 
 > A Telegram bot that protects groups: it blocks links from non-admins and deletes them automatically, welcomes new members, and has a warning system (/warn as a reply) that mutes a member for 24 hours at 3 warnings (configurable). It also has /mute, /unmute, /rules and /setrules, and every feature can be switched on or off from the group itself (/antilink and /welcome). Built with grammY.
 
-[🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/telegram-guard-bot) · [⬇️ Download / تحميل](https://ahmadds.qzz.io/files/telegram_guard_bot.zip)
+[🌐 Live page / صفحة المشروع](https://lnmxapp.com/w/telegram-guard-bot) · [⬇️ Download / تحميل](https://lnmxapp.com/files/telegram_guard_bot.zip)
 
 **Version:** 1.0.0  
 **Language:** JavaScript  
@@ -44,6 +44,6 @@ node index.js
 بوت تلجرام لحماية القروبات: يمنع الروابط من غير المشرفين ويحذف الرسالة تلقائياً، ويرحّب بالأعضاء الجدد، ونظام تحذيرات (/warn بالرد على الرسالة) وعند 3 تحذيرات يكتم العضو 24 ساعة (قابلة للتعديل). فيه /mute و/unmute و/rules و/setrules، وكل ميزة تتفعل وتتوقف من القروب نفسه (/antilink و/welcome). مكتوب بمكتبة grammY.
 
 ---
-Made with ❤️ — more projects at https://ahmadds.qzz.io
+Made with ❤️ — more projects at https://lnmxapp.com
 
 📦 [All versions / كل الإصدارات](https://github.com/lnmx7/telegram-guard-bot/releases)
